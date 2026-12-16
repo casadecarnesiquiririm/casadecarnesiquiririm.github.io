@@ -364,8 +364,8 @@ if(MOSTRAR_ASSADOS){document.getElementById('assados').hidden=false;document.get
 const CORTES=[
  {c:'Bovinos',n:'Filé mignon',p:119.99,img:'img/file-mignon.webp'},
  {c:'Bovinos',n:'Picanha',p:119.99,img:'img/picanha.webp?v=2'},
- {c:'Bovinos',n:'Alcatra',p:74.99,img:'img/alcatra.webp'},
- {c:'Bovinos',n:'Contrafilé',p:74.99,img:'img/contrafile.webp'},
+ {c:'Bovinos',n:'Alcatra',p:79.99,img:'img/alcatra.webp'},
+ {c:'Bovinos',n:'Contrafilé',p:79.99,img:'img/contrafile.webp'},
  {c:'Bovinos',n:'Coxão mole',p:64.99,img:'img/coxao-mole.webp'},
  {c:'Bovinos',n:'Lagarto',p:59.99,img:'img/lagarto-cru.webp'},
  {c:'Bovinos',n:'Coxão duro',p:59.99,img:'img/coxao-duro.webp'},
@@ -412,20 +412,24 @@ const CORTES=[
  {c:'Diversos',n:'Bacon Aurora',p:59.99,img:'img/bacon.webp'},
  {c:'Congelados',n:'Lasanha 4 queijos Seara 600 g',p:23.99,u:'un',img:'img/lasanha-4-queijos.webp'},
  {c:'Congelados',n:'Lasanha à bolonhesa Seara 600 g',p:23.99,u:'un',img:'img/lasanha-bolonhesa.webp'},
+ {c:'Congelados',n:'Lasanha à bolonhesa Aurora',p:23.99,u:'un',img:'img/lasanha-aurora.webp'},
  {c:'Congelados',n:'Mac & Cheese com bacon Seara',p:13.99,u:'un',img:'img/mac-cheese.webp'},
  {c:'Congelados',n:'Nhoque de batata com queijo 1 kg',p:37.99,u:'un',img:'img/nhoque.webp'},
  {c:'Congelados',n:'Batata Aurora 1 kg',p:19.99,u:'un',img:'img/batata-aurora.webp'},
  {c:'Congelados',n:'Batata Cristal 2 kg',p:34.99,u:'un',img:'img/batata-cristal.webp'},
  {c:'Congelados',n:'Seleta de legumes Aurora',p:9.99,u:'un',img:'img/seleta.webp'},
+ {c:'Congelados',n:'Brócolis Nature Seara 300 g',p:7.50,u:'un',img:'img/brocolis.webp'},
  {c:'Congelados',n:'Alho descascado 1,1 kg',p:21.00,u:'un',img:'img/alho.webp'},
  {c:'Congelados',n:'Hambúrguer Texas Burger',p:2.50,u:'un',img:'img/texas-burger.webp'},
  {c:'Congelados',n:'Kibe Seara',p:24.99,u:'un',img:'img/kibe.webp'},
  {c:'Congelados',n:'Chicken Supreme Seara',p:17.99,u:'un',img:'img/chicken-supreme.webp'},
+ {c:'Congelados',n:'Frango recheado Seara 110 g',p:8.99,u:'un',img:'img/frango-recheado.webp'},
  {c:'Congelados',n:'Filezinho empanado Seara Air Fryer',p:19.99,u:'un',img:'img/filezinho-airfryer.webp'},
  {c:'Congelados',n:'Filé à milanesa Seara Protein',p:12.99,u:'un',img:'img/protein-milanesa.webp'},
  {c:'Congelados',n:'Filezinho empanado multigrãos Aurora (promoção)',p:10.00,u:'un',img:'img/filezinho-multigraos.webp?v=3'},
  {c:'Congelados',n:'Filé empanado 1,5 kg',p:59.99,u:'un',img:'img/filezinho-aurora.webp'},
  {c:'Congelados',n:'Coxinha da asa Aurora',p:24.99,u:'un',img:'img/coxinha-asa.webp'},
+ {c:'Congelados',n:'Meio das asas Aurora',p:37.99,u:'un',img:'img/meio-asas.webp'},
  {c:'Congelados',n:'Coração temperado Seara',p:49.99,u:'un',img:'img/coracao.webp'},
  {c:'Congelados',n:'Moela Aurora 1 kg',p:18.00,u:'un',img:'img/moela.webp'},
  {c:'Congelados',n:'Lombo temperado Aurora',p:49.99,img:'img/lombo-temperado.webp'},
@@ -434,12 +438,15 @@ const CORTES=[
  {c:'Congelados',n:'Linguiça de pernil Perdigão Na Brasa',p:27.99,u:'un',img:'img/linguica-pernil-nabrasa.webp'},
  {c:'Congelados',n:'Linguiça com queijo coalho Seara',p:17.99,u:'un',img:'img/linguica-coalho.webp'},
  {c:'Congelados',n:'Linguiça de frango com bacon Seara 500 g',p:24.99,u:'un',img:'img/linguica-frango-bacon.webp'},
+ {c:'Congelados',n:'Linguiça de frango Frigomes',p:29.99,img:'img/linguica-frango-frigomes.webp?v=3'},
+ {c:'Congelados',n:'Linguiça apimentada Frigomes',p:39.99,img:'img/linguica-apimentada-frigomes.webp?v=3'},
  {c:'Congelados',n:'Tilápia',p:34.99,u:'un',img:'img/tilapia.webp'},
  {c:'Congelados',n:'Merluza',p:26.99,u:'un',img:'img/merluza.webp?v=3'},
  {c:'Frios',n:'Mortadela Aurora',p:7.99,u:'un',img:'img/mortadela.webp'},
  {c:'Frios',n:'Presunto Aurora',p:8.99,u:'un',img:'img/presunto.webp'},
  {c:'Frios',n:'Mussarela Aurora',p:10.99,u:'un',img:'img/mussarela.webp'},
  {c:'Frios',n:'Linguiça fininha',p:9.99,u:'un',img:'img/linguica-fininha.webp'},
+ {c:'Frios',n:'Requeijão Vigor 200 g',p:9.99,u:'un',img:'img/requeijao.webp'},
  {c:'Frios',n:'Margarina Qualy',p:9.99,u:'un',img:'img/margarina.webp'},
  {c:'Bebidas',n:'Coca-Cola lata 350 ml',p:6.00,u:'un',img:'img/coca-lata.webp?v=3'},
  {c:'Bebidas',n:'Fanta laranja lata 350 ml',p:6.00,u:'un',img:'img/fanta-lata.webp'},
@@ -491,7 +498,7 @@ const CORTES=[
  {c:'Assados',n:'Pernil assado',p:59.99,img:'img/pernil.webp?v=2'},
  {c:'Assados',n:'Maminha assada',p:119.99},
  {c:'Assados',n:'Costelinha assada',p:79.99,img:'img/costelinha-suina.webp'},
- {c:'Assados',n:'Picanha assada',p:169.99},
+ {c:'Assados',n:'Picanha assada',p:250.00,img:'img/picanha-assada.webp'},
  {c:'Assados',n:'Cupim assado',p:110.0,img:'img/cupim.webp'},
  {c:'Assados',n:'Rocambole',p:99.99,img:'img/rocambole.webp'},
  {c:'Assados',n:'Lagarto assado',p:110.0,img:'img/lagarto.webp'}
@@ -502,10 +509,12 @@ const NATAL=[
  {n:'Coxa com sobrecoxa',p:39.99,img:'img/coxa-sobrecoxa.webp?v=2'},
  {n:'Costela',p:79.99,img:'img/costela.webp'},
  {n:'Maminha',p:139.99,img:'img/maminha-natal.webp'},
+ {n:'Picanha',p:250.00,img:'img/picanha-assada.webp'},
  {n:'Rocambole de carne moída',p:89.99,img:'img/rocambole.webp'},
  {n:'Lagarto',p:119.99,img:'img/lagarto.webp'},
  {n:'Pernil',p:59.99,img:'img/pernil.webp?v=2'},
  {n:'Costelinha suína',p:89.99,img:'img/costelinha-suina.webp'},
+ {n:'Lombo suíno',p:99.99,img:'img/lombo-assado.webp'},
  {n:'Linguiça',p:59.99,img:'img/linguica.webp'},
  {n:'Cupim',p:110.00,img:'img/cupim.webp'}
 ];
@@ -519,8 +528,8 @@ const kg=v=>v<1?Math.round(v*1000)+' g':(String(+v.toFixed(2)).replace('.',','))
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
 let obs='',F={};
-try{const s=JSON.parse(localStorage.getItem('iqr-pedido-v6')||'{}');Object.assign(qtd,s.q||{});obs=s.o||'';F=s.f||{}}catch(e){}
-const salvar=()=>{try{localStorage.setItem('iqr-pedido-v6',JSON.stringify({q:qtd,o:obs,f:{n:$('cName').value,a:$('cAddr').value}}))}catch(e){}};
+try{const s=JSON.parse(localStorage.getItem('iqr-pedido-v9')||'{}');Object.assign(qtd,s.q||{});obs=s.o||'';F=s.f||{}}catch(e){}
+const salvar=()=>{try{localStorage.setItem('iqr-pedido-v9',JSON.stringify({q:qtd,o:obs,f:{n:$('cName').value,a:$('cAddr').value}}))}catch(e){}};
 
 function tabs(){
  $('tabs').innerHTML=cats.map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
